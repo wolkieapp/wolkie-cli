@@ -23,8 +23,8 @@ brew install wolkieapp/tap/wolkie
 Run directly with `npx` or install globally (uses platform `optionalDependencies` with zero `postinstall` scripts):
 
 ```bash
-npx wolkie --help
-npm install -g wolkie
+npx @wolkie/cli --help
+npm install -g @wolkie/cli
 ```
 
 ### mise
